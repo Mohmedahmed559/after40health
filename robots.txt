@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohmedahmed559.github.io/after40health/sitemap.xml
